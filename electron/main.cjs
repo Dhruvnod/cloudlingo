@@ -32,7 +32,7 @@ function createWindow() {
     minHeight: 560,
     title: 'cloudlingo',
     icon: path.join(__dirname, 'icon.png'),
-    backgroundColor: nativeTheme.shouldUseDarkColors ? '#1a1217' : '#fff5f8',
+    backgroundColor: nativeTheme.shouldUseDarkColors ? '#1e1419' : '#fff3f8',
     autoHideMenuBar: true,
     show: false,
     webPreferences: { sandbox: true },
