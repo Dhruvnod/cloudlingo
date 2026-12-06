@@ -1,4 +1,5 @@
 import { TopBar } from '../components/Chrome';
+import { RELEASES_URL } from '../lib/update';
 import { POSTINGS_SAMPLE, SKILLS } from '../content/skills';
 import { ALL_LESSONS } from '../lib/course';
 import { lastDays } from '../lib/dates';
@@ -138,6 +139,13 @@ export function ProgressScreen() {
       >
         Reset all progress
       </button>
+
+      <p className="footnote muted">
+        cloudlingo version {__APP_VERSION__} ·{' '}
+        <a href={RELEASES_URL} target="_blank" rel="noreferrer">
+          Latest version
+        </a>
+      </p>
     </div>
   );
 }

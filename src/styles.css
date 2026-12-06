@@ -179,6 +179,7 @@ h3 {
   letter-spacing: 0.02em;
   padding: 12px 20px;
   border-radius: 14px;
+  text-decoration: none;
   box-shadow: 0 4px 0 var(--btn-edge);
   cursor: pointer;
   transition: transform 0.06s, box-shadow 0.06s, filter 0.15s;

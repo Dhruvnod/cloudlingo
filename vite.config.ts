@@ -6,5 +6,6 @@ const { version } = JSON.parse(readFileSync(new URL('./package.json', import.met
 
 export default defineConfig({
   plugins: [react()],
-  define: { __APP_VERSION__: JSON.stringify(version) },
+  // APP_VERSION overrides the version, to test the update notice against a real release.
+  define: { __APP_VERSION__: JSON.stringify(process.env.APP_VERSION ?? version) },
 });
