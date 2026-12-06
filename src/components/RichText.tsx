@@ -20,7 +20,7 @@ export function Inline({ text }: { text: string }) {
     <>
       {parts.map((part, i) => {
         if (part.length > 2 && part.startsWith('$') && part.endsWith('$')) return <Tex key={i} tex={part.slice(1, -1)} />;
-        if (part.startsWith('**') && part.endsWith('**') && part.length > 4) return <strong key={i}>{part.slice(2, -2)}</strong>;
+        if (part.startsWith('**') && part.endsWith('**') && part.length > 4) return <strong key={i}><Inline text={part.slice(2, -2)} /></strong>;
         if (part.startsWith('`') && part.endsWith('`') && part.length > 2) return <code key={i}>{part.slice(1, -1)}</code>;
         return <Fragment key={i}>{part}</Fragment>;
       })}

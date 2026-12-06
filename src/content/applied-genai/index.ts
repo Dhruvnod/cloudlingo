@@ -4,6 +4,8 @@
 import type { Course } from '../../types';
 import { soon } from '../soon';
 import { lineThatLearns } from '../stage1/line-that-learns';
+import { fourWays } from './four-ways';
+import { vectors } from './vectors';
 import { whatIsMl } from './what-is-ml';
 
 export const APPLIED_GENAI: Course = {
@@ -20,8 +22,8 @@ export const APPLIED_GENAI: Course = {
       description: 'What learning from data means, the four ways a machine can learn, and the maths a network runs on.',
       units: [
         whatIsMl,
-        soon('ag-four-ways', 'Four Ways to Learn', 'Supervised, unsupervised (k-means by hand), semi-supervised and reinforcement learning.', 'lessons', 'Section 02'),
-        soon('ag-vectors', 'Vectors and Matrices', 'Dot products, matrix multiplication by hand, and why a layer is one matrix multiply.', 'lessons', 'Section 03'),
+        fourWays,
+        vectors,
       ],
     },
     {

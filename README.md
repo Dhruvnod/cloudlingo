@@ -9,7 +9,8 @@ It has two courses, switched at the top of the Learn screen:
 - **Career path**: the ML/AI Engineer path. The first unit, **The Line That Learns**, is ready (7 lessons on how a
   model learns by gradient descent).
 - **Applied GenAI**: a university course on applied generative AI, section by section, from a straight line to
-  backpropagation. **What Is Machine Learning?** (5 lessons) and The Line That Learns are ready.
+  backpropagation. Sections 01–04 are ready: What Is Machine Learning?, Four Ways to Learn, Vectors and
+  Matrices, and The Line That Learns.
 
 Every subject is open, with its own Practice mode, plus interview flashcards, XP, streaks and a job-readiness meter.
 

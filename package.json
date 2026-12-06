@@ -1,7 +1,7 @@
 {
   "name": "cloudlingo",
   "private": true,
-  "version": "0.2.0",
+  "version": "0.3.0",
   "description": "A Duolingo-style path to job-ready ML/AI Engineer",
   "type": "module",
   "main": "electron/main.cjs",
