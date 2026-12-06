@@ -1,0 +1,49 @@
+{
+  "name": "cloudlingo",
+  "private": true,
+  "version": "0.2.0",
+  "description": "A Duolingo-style path to job-ready ML/AI Engineer",
+  "type": "module",
+  "main": "electron/main.cjs",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit",
+    "app": "vite build && electron .",
+    "build:exe": "npm run build && electron-builder --win"
+  },
+  "build": {
+    "appId": "app.cloudlingo",
+    "productName": "cloudlingo",
+    "directories": {
+      "output": "release"
+    },
+    "files": [
+      "dist/**/*",
+      "electron/**/*"
+    ],
+    "win": {
+      "target": "portable",
+      "icon": "electron/icon.png"
+    },
+    "portable": {
+      "artifactName": "cloudlingo.exe"
+    }
+  },
+  "devDependencies": {
+    "@types/katex": "^0.16.8",
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.1.2",
+    "electron": "^45.0.0",
+    "electron-builder": "^26.18.0",
+    "katex": "^0.19.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "typescript": "^7.0.2",
+    "vite": "^8.3.5",
+    "vitest": "^5.0.5"
+  }
+}

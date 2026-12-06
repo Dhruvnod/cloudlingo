@@ -1,0 +1,9 @@
+node_modules
+dist
+coverage
+*.local
+.DS_Store
+release
+backup
+tsconfig.tsbuildinfo
+.claude/settings.local.json
